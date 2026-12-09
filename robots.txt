@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /previa/
 Allow: /
 
 Sitemap: https://ollyos.com.br/sitemap.xml
